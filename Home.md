@@ -8,7 +8,7 @@ WriteItDown is an application allowing you to have virtual notebooks with notes 
 
 Minimum Features required for a minimum viable product, MVP.
 
-# **[Datatbase Schema](TO DO: Link to Schema)**
+# **[Datatbase Schema](https://github.com/TylerRuby0821/WriteItDown/wiki/_new)**
 
 Schema for the database used in the application
 
