@@ -1,4 +1,4 @@
-Welcome to the React-Solo-Project Wiki!
+Welcome to the WriteItDown wiki!
 
 This project will be based off EverNote.
 
