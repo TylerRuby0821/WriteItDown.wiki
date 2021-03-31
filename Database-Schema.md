@@ -7,6 +7,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name   | data type | details
 |---------------|-----------|----------|
 |id	        | integer   |not null, primary key
+|username       | string    |not null, (Ununsed at this time)
 |email	        | string    |not null, indexed, unique
 |hashedPassword | string    |not null
 |createdAt	| datetime  |not null
@@ -41,8 +42,9 @@ Schema for PostgresQL using Sequelize ORM
 |noteId         |integer    |not null, Foreign Key
 |tagId          |integer    |not null, Foreign Key
 
-#Tags
+# Tags
 | column name   | data type | details
 |---------------|-----------|----------|
-|tagId          |integer   |not null, PK
+|tagId          |integer    |not null, PK
+|userId         |integer    |not null, FK(Users Table)
 |tagName        |string     |not null
